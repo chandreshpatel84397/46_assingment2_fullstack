@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>React CDN - 2 Components</title>
+
+  <!-- 1. React Core Library -->
+  <script crossorigin src="https://unpkg.com/react@18/umd/react.development.js"></script>
+  <!-- 2. ReactDOM Library for Web/DOM manipulation -->
+  <script crossorigin src="https://unpkg.com/react-dom@18/umd/react-dom.development.js"></script>
+  <!-- 3. Babel for translating JSX to JavaScript in the browser -->
+  <script src="https://unpkg.com/@babel/standalone/babel.min.js"></script>
+
+  
+</head>
+<body>
+
+  <!-- Root element where React will inject our app -->
+  <div id="root"></div>
+
+  <!-- Note: type="text/babel" is required so Babel compiles our JSX -->
+  <script type="text/babel">
+
+    // Component 1: Header Component
+    function Header() {
+      return (
+        <header className="header">
+          <h1>Welcome to My React CDN App</h1>
+          <p>Built without any build tools!</p>
+        </header>
+      );
+    }
+
+    // Component 2: UserCard Component
+    function UserCard() {
+      return (
+        <div className="card">
+          <h2>Student Profile</h2>
+          <p><strong>Role:</strong> Learning React Architecture</p>
+          <p><strong>Status:</strong> Component 2 successfully rendered!</p>
+        </div>
+      );
+    }
+
+    // Main App Component combining both components
+    function App() {
+      return (
+        <React.Fragment>
+          <Header />
+          <UserCard />
+        </React.Fragment>
+      );
+    }
+
+    // Rendering to the DOM
+    const container = document.getElementById('root');
+    const root = ReactDOM.createRoot(container);
+    root.render(<App />);
+
+  </script>
+</body>
+</html>

@@ -1,0 +1,50 @@
+[
+    {
+        "id": 1,
+        "firstname": "Chandresh",
+        "lastname": "Patel",
+        "semester": 5,
+        "division": "A",
+        "gender": "Male"
+    },
+    {
+        "id": 2,
+        "firstname": "Rahul",
+        "lastname": "Shah",
+        "semester": 5,
+        "division": "B",
+        "gender": "Male"
+    },
+    {
+        "id": 3,
+        "firstname": "Priya",
+        "lastname": "Patel",
+        "semester": 6,
+        "division": "A",
+        "gender": "Female"
+    },
+    {
+        "id": 4,
+        "firstname": "Neha",
+        "lastname": "Desai",
+        "semester": 6,
+        "division": "B",
+        "gender": "Female"
+    },
+    {
+        "id": 5,
+        "firstname": "Amit",
+        "lastname": "Shah",
+        "semester": 5,
+        "division": "A",
+        "gender": "Male"
+    },
+    {
+        "id": 6,
+        "firstname": "Riya",
+        "lastname": "Mehta",
+        "semester": 4,
+        "division": "C",
+        "gender": "Female"
+    }
+]
